@@ -5,7 +5,7 @@
 
 <!-- Animated Typing SVG -->
 <a href="https://github.com/raissacvf">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=850&color=F472B6&center=true&vCenter=true&width=680&lines=QA+Engineer+%7C+Cypress%2C+Playwright%2C+RestAssured+%26+CI%2FCD;Front-end+Developer+%7C+React%2C+TypeScript%2C+Tailwind+%26+UI;4+aplica%C3%A7%C3%B5es+Front-end+em+produ%C3%A7%C3%A3o+na+Vercel+%E2%9C%A8;Aberta+a+vagas+Pleno+(QA+%2F+Front)+e+projetos+Freelance+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=850&color=F472B6&center=true&vCenter=true&width=680&lines=QA+Engineer+%7C+Cypress%2C+Playwright%2C+RestAssured+%26+CI%2FCD;Front-end+Developer+%7C+React%2C+TypeScript%2C+Tailwind+%26+UI" alt="Typing SVG" />
 </a>
 
 <br/>
